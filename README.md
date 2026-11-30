@@ -20,9 +20,6 @@ flowchart LR
 ```
 
 ## Database schema
-data = response.json()
-
-print(data["hourly"]["pm10"])
 
 Two tables, one row per hour (UTC). The primary key `measured_at` prevents duplicates.
 
