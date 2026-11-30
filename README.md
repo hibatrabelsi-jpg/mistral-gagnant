@@ -19,7 +19,7 @@ flowchart LR
     C --> F
 ```
 
-## Database schemaresponse = requests.get(url)
+## Database schema
 data = response.json()
 
 print(data["hourly"]["pm10"])
